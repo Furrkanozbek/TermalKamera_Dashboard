@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{DF6DE195-1B5C-4844-A855-DC5D0B65FB9D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermalKamera.Domain", "src\TermalKamera.Domain\TermalKamera.Domain.csproj", "{6F3DDD18-9C5C-4B59-B9A8-035B51F5EA55}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermalKamera.Application", "src\TermalKamera.Application\TermalKamera.Application.csproj", "{82D8DDFC-2311-492C-9837-A48223CA4CE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermalKamera.Infrastructure", "src\TermalKamera.Infrastructure\TermalKamera.Infrastructure.csproj", "{A14FF010-3803-4104-996B-DE6D623A0DC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermalKamera.API", "src\TermalKamera.API\TermalKamera.API.csproj", "{1E04EE44-6C7C-44CC-ACFE-5A980E5E135C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermalKamera.Worker", "src\TermalKamera.Worker\TermalKamera.Worker.csproj", "{7DBDF1BF-8ADC-458E-96AA-30A53B64C903}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F3DDD18-9C5C-4B59-B9A8-035B51F5EA55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F3DDD18-9C5C-4B59-B9A8-035B51F5EA55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F3DDD18-9C5C-4B59-B9A8-035B51F5EA55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F3DDD18-9C5C-4B59-B9A8-035B51F5EA55}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82D8DDFC-2311-492C-9837-A48223CA4CE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82D8DDFC-2311-492C-9837-A48223CA4CE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82D8DDFC-2311-492C-9837-A48223CA4CE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82D8DDFC-2311-492C-9837-A48223CA4CE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A14FF010-3803-4104-996B-DE6D623A0DC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A14FF010-3803-4104-996B-DE6D623A0DC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A14FF010-3803-4104-996B-DE6D623A0DC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A14FF010-3803-4104-996B-DE6D623A0DC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E04EE44-6C7C-44CC-ACFE-5A980E5E135C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E04EE44-6C7C-44CC-ACFE-5A980E5E135C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E04EE44-6C7C-44CC-ACFE-5A980E5E135C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E04EE44-6C7C-44CC-ACFE-5A980E5E135C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DBDF1BF-8ADC-458E-96AA-30A53B64C903}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DBDF1BF-8ADC-458E-96AA-30A53B64C903}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DBDF1BF-8ADC-458E-96AA-30A53B64C903}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DBDF1BF-8ADC-458E-96AA-30A53B64C903}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6F3DDD18-9C5C-4B59-B9A8-035B51F5EA55} = {DF6DE195-1B5C-4844-A855-DC5D0B65FB9D}
+		{82D8DDFC-2311-492C-9837-A48223CA4CE3} = {DF6DE195-1B5C-4844-A855-DC5D0B65FB9D}
+		{A14FF010-3803-4104-996B-DE6D623A0DC3} = {DF6DE195-1B5C-4844-A855-DC5D0B65FB9D}
+		{1E04EE44-6C7C-44CC-ACFE-5A980E5E135C} = {DF6DE195-1B5C-4844-A855-DC5D0B65FB9D}
+		{7DBDF1BF-8ADC-458E-96AA-30A53B64C903} = {DF6DE195-1B5C-4844-A855-DC5D0B65FB9D}
+	EndGlobalSection
+EndGlobal
