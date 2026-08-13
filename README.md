@@ -55,4 +55,3 @@ dotnet run --project src/TermalKamera.Worker
 
 ---
 
-> **ÖNEMLİ NOT:** Bu projedeki kodların yapısı olduğu gibi korunmuş olup hiçbir kod değişikliği yapılmamıştır. Yalnızca sistem ortamının hazırlanması ve uygulamanın en yalın haliyle ayağa kaldırılması hedeflenmiştir.
